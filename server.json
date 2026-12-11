@@ -3,8 +3,19 @@
   "name": "com.simpig/esim",
   "title": "SimPig eSIM",
   "description": "Buy prepaid travel eSIMs for 200+ countries via MCP with no API key or sign-up.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://simpig.com/api",
+  "repository": {
+    "url": "https://github.com/meetsidequest/simpig.com-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://simpig.com/brand/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
