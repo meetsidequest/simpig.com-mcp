@@ -1,4 +1,4 @@
-[![mcptry](https://mcptry.com/badge/com.simpig/esim)](https://mcptry.com/servers/com.simpig/esim)
+[[mcptry](https://mcptry.com/badge/com.simpig/esim)](https://mcptry.com/servers/com.simpig/esim)
 
 # SimPig MCP, A2A & REST Examples
 
