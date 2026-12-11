@@ -1,6 +1,6 @@
 # SimPig eSIM MCP Server
 
-[![mcptry](https://mcptry.com/badge/com.simpig/esim)](https://mcptry.com/servers/com.simpig/esim)
+[![mcptry](https://mcptry.com/badge/com.simpig/esim)](https://mcptry.com/servers/com.simpig/esim) [![SimPig eSIM MCP Server MCP server – quality and maintenance score on Glama](https://glama.ai/mcp/servers/meetsidequest/simpig.com-mcp/badges/score.svg)](https://glama.ai/mcp/servers/meetsidequest/simpig.com-mcp)
 
 MCP server for buying prepaid travel eSIMs across 200+ countries and regions. **No API key, no account, and no dependencies required.**
 
