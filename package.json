@@ -1,0 +1,29 @@
+{
+  "name": "simpig-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for SimPig travel eSIMs (200+ countries, no API key or sign-up required).",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "simpig-mcp": "./index.mjs"
+  },
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "esim",
+    "travel",
+    "simpig"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "homepage": "https://simpig.com/api",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/meetsidequest/simpig.com-mcp.git"
+  }
+}

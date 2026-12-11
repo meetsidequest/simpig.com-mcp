@@ -1,8 +1,15 @@
-[[mcptry](https://mcptry.com/badge/com.simpig/esim)](https://mcptry.com/servers/com.simpig/esim)
+# SimPig eSIM MCP Server
 
-# SimPig MCP, A2A & REST Examples
+[![mcptry](https://mcptry.com/badge/com.simpig/esim)](https://mcptry.com/servers/com.simpig/esim)
 
-Buy prepaid travel eSIMs for 200+ countries and regions from any AI assistant or script — **no API key, no account, no SDK required**.
+MCP server for buying prepaid travel eSIMs across 200+ countries and regions. **No API key, no account, and no dependencies required.**
+
+This repository includes:
+- A zero-dependency **stdio MCP server** (`index.mjs` + `Dockerfile`) that bridges local MCP clients to SimPig's hosted MCP endpoint.
+- Direct **Streamable HTTP** connection details (`https://simpig.com/api/mcp`).
+- Runnable REST, MCP, and A2A examples plus the Official MCP Registry manifest (`server.json`).
+
+## Endpoints & Docs
 
 - **MCP endpoint (Streamable HTTP):** `https://simpig.com/api/mcp`
 - **MCP server card:** `https://simpig.com/.well-known/mcp/server-card.json`
@@ -14,9 +21,7 @@ Buy prepaid travel eSIMs for 200+ countries and regions from any AI assistant or
 
 ## Connect via MCP
 
-### Claude Desktop / Cursor / Windsurf
-
-Add SimPig as a remote Streamable HTTP MCP server:
+### Option 1: Remote Streamable HTTP (no install)
 
 ```json
 {
@@ -26,6 +31,34 @@ Add SimPig as a remote Streamable HTTP MCP server:
     }
   }
 }
+```
+
+### Option 2: Local stdio server (Node.js 20+)
+
+```bash
+git clone https://github.com/meetsidequest/simpig.com-mcp.git
+cd simpig.com-mcp
+node index.mjs
+```
+
+Claude Desktop / Cursor stdio config:
+
+```json
+{
+  "mcpServers": {
+    "simpig": {
+      "command": "node",
+      "args": ["/path/to/simpig.com-mcp/index.mjs"]
+    }
+  }
+}
+```
+
+### Option 3: Docker
+
+```bash
+docker build -t simpig-mcp .
+docker run -i --rm simpig-mcp
 ```
 
 ### MCP Inspector
@@ -53,7 +86,7 @@ npx @modelcontextprotocol/inspector --transport http --server-url https://simpig
 
 ## Official MCP Registry
 
-This repo includes [`server.json`](server.json) ready for publishing to the Official MCP Registry (`mcp-publisher publish`).
+This repo includes [`server.json`](server.json) for publishing to the Official MCP Registry (`com.simpig/esim`).
 
 ## Support & Policies
 
