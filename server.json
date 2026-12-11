@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.simpig/esim",
+  "title": "SimPig eSIM",
+  "description": "Buy prepaid travel eSIMs for 200+ countries via MCP with no API key or sign-up.",
+  "version": "1.0.0",
+  "websiteUrl": "https://simpig.com/api",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://simpig.com/api/mcp"
+    }
+  ]
+}
